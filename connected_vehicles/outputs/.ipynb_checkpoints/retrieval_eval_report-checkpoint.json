@@ -1,0 +1,49 @@
+{
+  "top_k": 6,
+  "samples": [
+    {
+      "query": "P0301 rough idle misfire cylinder 1",
+      "precision@k": 0.5,
+      "recall@k": 0.5,
+      "retrieved_ids": [
+        "{\"kind\": \"doc\", \"metadata\": null, \"page\": null, \"source\": \"Connected_Vehicle_Troubleshooting_Sample.docx\"}",
+        "{\"kind\": \"doc\", \"metadata\": null, \"page\": null, \"source\": \"Connected_Vehicle_Troubleshooting_Sample.docx\"}",
+        "{\"kind\": \"doc\", \"metadata\": null, \"page\": null, \"source\": \"Connected_Vehicle_Troubleshooting_Sample.docx\"}"
+      ],
+      "relevant_ids": [
+        "{\"kind\": \"doc\", \"metadata\": null, \"page\": null, \"source\": \"Connected_Vehicle_Troubleshooting_Sample.docx\"}",
+        "{\"kind\": \"summary\", \"metadata\": {\"DTC\": \"P0301\", \"VIN\": \"1HGCM82633A004352\"}, \"page\": null, \"source\": null}"
+      ]
+    },
+    {
+      "query": "U0100 lost communication ECM PCM",
+      "precision@k": 0.5,
+      "recall@k": 0.5,
+      "retrieved_ids": [
+        "{\"kind\": \"doc\", \"metadata\": null, \"page\": null, \"source\": \"Connected_Vehicle_Troubleshooting_Sample.docx\"}",
+        "{\"kind\": \"doc\", \"metadata\": null, \"page\": null, \"source\": \"Connected_Vehicle_Troubleshooting_Sample.docx\"}",
+        "{\"kind\": \"doc\", \"metadata\": null, \"page\": null, \"source\": \"Connected_Vehicle_Troubleshooting_Sample.docx\"}"
+      ],
+      "relevant_ids": [
+        "{\"kind\": \"doc\", \"metadata\": null, \"page\": null, \"source\": \"Connected_Vehicle_Troubleshooting_Sample.docx\"}",
+        "{\"kind\": \"summary\", \"metadata\": {\"DTC\": \"U0100\", \"VIN\": \"1HGCM82633A004353\"}, \"page\": null, \"source\": null}"
+      ]
+    },
+    {
+      "query": "P0420 catalyst efficiency below threshold",
+      "precision@k": 0.5,
+      "recall@k": 0.5,
+      "retrieved_ids": [
+        "{\"kind\": \"doc\", \"metadata\": null, \"page\": null, \"source\": \"Connected_Vehicle_Troubleshooting_Sample.docx\"}",
+        "{\"kind\": \"doc\", \"metadata\": null, \"page\": null, \"source\": \"Connected_Vehicle_Troubleshooting_Sample.docx\"}",
+        "{\"kind\": \"doc\", \"metadata\": null, \"page\": null, \"source\": \"Connected_Vehicle_Troubleshooting_Sample.docx\"}"
+      ],
+      "relevant_ids": [
+        "{\"kind\": \"doc\", \"metadata\": null, \"page\": null, \"source\": \"Connected_Vehicle_Troubleshooting_Sample.docx\"}",
+        "{\"kind\": \"summary\", \"metadata\": {\"DTC\": \"P0420\", \"VIN\": \"1HGCM82633A004354\"}, \"page\": null, \"source\": null}"
+      ]
+    }
+  ],
+  "macro_precision": 0.5,
+  "macro_recall": 0.5
+}

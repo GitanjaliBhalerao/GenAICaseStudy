@@ -1,0 +1,22 @@
+{
+  "telemetry_rows": 1080,
+  "telemetry_vins": 3,
+  "missing_rates": {
+    "VIN": 0.0,
+    "timestamp": 0.0,
+    "speed_kmh": 0.001851851851851852,
+    "rpm": 0.000925925925925926,
+    "temp_c": 0.0,
+    "soc": 0.0,
+    "lat": 0.09814814814814815,
+    "lon": 0.09814814814814815,
+    "trip_id": 0.0
+  },
+  "trip_count": 2,
+  "dtc_rows": 3,
+  "dtc_codes_top": {
+    "P0301": 1,
+    "U0100": 1,
+    "P0420": 1
+  }
+}

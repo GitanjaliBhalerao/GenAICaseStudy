@@ -1,0 +1,4 @@
+VIN,timestamp,DTC,description
+1HGCM82633A004352,2025-06-01T08:20:00+00:00,P0301,Cylinder 1 Misfire Detected
+1HGCM82633A004353,2025-06-01T08:35:00+00:00,U0100,Lost Communication With ECM/PCM
+1HGCM82633A004354,2025-06-01T08:50:00+00:00,P0420,Catalyst System Efficiency Below Threshold (Bank 1)

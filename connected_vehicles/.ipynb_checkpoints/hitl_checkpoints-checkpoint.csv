@@ -1,0 +1,2 @@
+timestamp,step,approved,rationale,risk_notes,metadata
+2025-12-18T06:13:14.837949Z,Validate GenAI Output on DIRTY Data,True,y,y,"{""dirty_output_len"": 3647, ""context"": {""rows"": 1200, ""speed_min"": -25.0, ""speed_max"": 116.23277788785666, ""accel_min"": -5.435121880477486, ""accel_max"": 14.0, ""distance_min"": 0.0, ""distance_max"": 103.3756734527052, ""null_counts"": {""time_sec"": 0, ""vehicle_speed_kmph"": 0, ""longitudinal_accel_mps2"": 0, ""steering_angle_deg"": 30, ""lead_vehicle_distance_m"": 0}}}"
